@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "cd az-fashion-store/frontend && npm install --include=dev && cd ../backend && npm install --include=dev",
+  "buildCommand": "cd az-fashion-store/frontend && npm run build",
+  "outputDirectory": "az-fashion-store/frontend/dist",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
