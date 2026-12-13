@@ -1,0 +1,17 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "buildCommand": "cd frontend && npm run build",
+    "framework": "vite",
+    "installCommand": "cd frontend && npm install",
+    "outputDirectory": "frontend/dist",
+    "rewrites": [
+        {
+            "destination": "https://YOUR-BACKEND-DOMAIN.example.com/api/$1",
+            "source": "/api/(.*)"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/(.*)"
+        }
+    ]
+}

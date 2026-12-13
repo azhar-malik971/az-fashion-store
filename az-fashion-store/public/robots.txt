@@ -1,0 +1,15 @@
+# AZ Fashion Store — robots.txt
+# Update the domain below when you connect your real domain, and keep the
+# same file in frontend/public/ so Vite copies it to the deployed site root.
+User-agent: *
+Allow: /
+
+# Private / admin areas must not be indexed
+Disallow: /admin
+Disallow: /account
+Disallow: /checkout
+Disallow: /cart
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://az-fashion-store.vercel.app/sitemap.xml

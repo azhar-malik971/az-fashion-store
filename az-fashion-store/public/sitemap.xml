@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AZ Fashion Store — static starter sitemap.
+  TODO before launch:
+    1. Replace https://az-fashion-store.vercel.app with your real domain
+       (also in robots.txt and VITE_SITE_URL).
+    2. Add one <url> per product, e.g.
+       <url><loc>https://YOUR-DOMAIN/product/classic-cotton-crew-t-shirt</loc></url>
+       (generate from the products table / GET /api/products).
+    3. Keep a copy in frontend/public/sitemap.xml so it is deployed at
+       https://YOUR-DOMAIN/sitemap.xml, then submit it in Google Search
+       Console (see README).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://az-fashion-store.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/shop</loc><priority>0.9</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/men</loc><priority>0.9</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/women</loc><priority>0.9</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/kids</loc><priority>0.9</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/new-arrivals</loc><priority>0.8</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/sale</loc><priority>0.8</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/about</loc><priority>0.5</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/contact</loc><priority>0.5</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/terms</loc><priority>0.3</priority></url>
+  <url><loc>https://az-fashion-store.vercel.app/return-policy</loc><priority>0.3</priority></url>
+</urlset>
