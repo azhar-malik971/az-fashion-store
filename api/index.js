@@ -1,2 +1,2 @@
 'use strict';
-module.exports = require('../backend/app');
+module.exports = require('../az-fashion-store/backend/app');
